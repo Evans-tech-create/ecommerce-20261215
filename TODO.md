@@ -57,6 +57,7 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitia| Fait | Les règles de gestion permettent de définir le fonctionnement des motos, des livreurs, des tournées, des pannes et le calcul des salaires au sein de la coopérative|
+
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
