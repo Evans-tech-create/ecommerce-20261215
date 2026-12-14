@@ -48,7 +48,7 @@
 | [x] | Dépôt Git créé et partagé avec l'enseignant |Maeva | Fait |le projet a juste été rendu public |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Maeva| Fait | pour accedez a la page d'acceuil: http://localhost:8000/|
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Maeva| Fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée |Maeva| Fait |Test fait a partir de la commande sur terminal: /opt/lampp/bin/php config/database.php |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
@@ -56,7 +56,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Mitia| Fait | Les règles de gestion permettent de définir le fonctionnement des motos, des livreurs, des tournées, des pannes et le calcul des salaires au sein de la coopérative|
 | [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
 | [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
